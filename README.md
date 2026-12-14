@@ -4,7 +4,7 @@ Free, private online tools for everyday tasks. No login, no uploads, no paid API
 
 The whole site hangs on a clothesline like a sheet that ripples in the wind. Tap it once and it holds still.
 
-**Live site:** https://YOUR-USERNAME.github.io/handykit/
+**Live site:** https://Handkit.github.io/handykit/
 
 ## Tools
 
@@ -27,12 +27,7 @@ The whole site hangs on a clothesline like a sheet that ripples in the wind. Tap
 
 Download `index.html` and open it in a browser.
 
-## Deploy on GitHub Pages
 
-1. Upload `index.html` and `README.md` to a public repository.
-2. Open **Settings > Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then **Save**.
 
 ## Built with
 
